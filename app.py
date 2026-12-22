@@ -16,7 +16,7 @@ st.markdown(
     <style>
         .stApp { background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 50%, #F8FAFC 100%); color: #0F172A; }
         .hero-box { background: linear-gradient(135deg, #EFF6FF 0%, #F5F3FF 100%); border: 1px solid #DBEAFE; border-radius: 16px; padding: 1.4rem 1.7rem; margin-bottom: 1.2rem; }
-        .hero-title { font-size: 1.9rem; font-weight: 800; margin: 0; color: #1E3A8A; }
+        .hero-title  { font-size: 2.5rem !important; font-weight: 800 !important; line-height: 1.2; margin: 0; color: #1E3A8A; } 
         .hero-sub { color: #475569; margin-top: 0.3rem; font-size: 0.95rem; }
         .val-card { background: #FFFFFF; border: 1.5px solid #BFDBFE; border-radius: 16px; padding: 1.4rem; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06); margin-bottom: 1rem; }
         .val-label { color: #2563EB; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; }
@@ -135,7 +135,7 @@ def apply_city_preset():
 h_left, h_right = st.columns([3.5, 1])
 with h_left:
     st.markdown(
-        '<div class="hero-box"><p class="hero-title">🏠 PropVal AI — House Price Prediction System</p>'
+        '<div class="hero-box"><div class="hero-title">🏠 PropVal AI — House Price Prediction System</div>'
         '<p class="hero-sub">End-to-end Linear Regression valuation engine with engineered layout ratios, geospatial presets, and live inference.</p></div>',
         unsafe_allow_html=True,
     )
